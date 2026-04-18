@@ -1,10 +1,11 @@
+
 {
-  "projectId": "gen-lang-client-0767596924",
-  "appId": "1:569944597569:web:101808e7dbc448f3b852c0",
-  "apiKey": "AIzaSyCg7Zm0lKOBKfvkxAlt9MqmfFJ_pi59pzA",
-  "authDomain": "gen-lang-client-0767596924.firebaseapp.com",
-  "firestoreDatabaseId": "ai-studio-8b3124d8-9985-45cf-8f62-b8dc3756f5a1",
-  "storageBucket": "gen-lang-client-0767596924.firebasestorage.app",
-  "messagingSenderId": "569944597569",
-  "measurementId": ""
+  "projectId": "telehealth-495ee",
+  "appId": "1:322560843000:web:4743d1daf01b0b53456f0d",
+  "apiKey": "AIzaSyC6cbcWJFe-5POS3dPJLscRK9BWJ2wuXoA",
+  "authDomain": "telehealth-495ee.firebaseapp.com",
+  "firestoreDatabaseId": "(default)",
+  "storageBucket": "telehealth-495ee.firebasestorage.app",
+  "messagingSenderId": "322560843000",
+  "measurementId": "G-CGD297Y1MQ"
 }

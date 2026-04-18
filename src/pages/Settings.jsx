@@ -85,7 +85,7 @@ const Settings = () => {
                   <label className="text-xs font-bold font-label uppercase text-on-surface-variant tracking-wider mb-2 flex">Email Address</label>
                   <span className="material-symbols-outlined absolute left-3 top-9 text-outline-variant text-[18px]">mail</span>
                   <input type="email" defaultValue="john.doe@example.com" disabled className="w-full pl-10 pr-4 py-2.5 bg-surface-container opacity-60 border border-outline-variant/20 rounded-lg text-sm text-on-surface font-body cursor-not-allowed" />
-                  <p className="text-[10px] text-on-surface-variant mt-1 italic">Email is managed by your authentication provider.</p>
+                  <p className="text-[10px] text-on-surface-variant mt-1 italic">Email changes require account verification and are restricted in this view.</p>
                 </div>
                 <div className="space-y-1.5 relative">
                   <label className="text-xs font-bold font-label uppercase text-on-surface-variant tracking-wider">Phone Number</label>

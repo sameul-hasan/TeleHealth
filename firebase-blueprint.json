@@ -12,12 +12,48 @@
         "createdAt": { "type": "string", "format": "date-time" }
       },
       "required": ["email", "name", "role", "createdAt"]
+    },
+    "Appointment": {
+      "title": "Appointment",
+      "description": "A booked consultation between a patient and a provider.",
+      "type": "object",
+      "properties": {
+        "patientId": { "type": "string" },
+        "patientName": { "type": "string" },
+        "patientEmail": { "type": "string", "format": "email" },
+        "doctorName": { "type": "string" },
+        "specialty": { "type": "string" },
+        "appointmentDate": { "type": "string", "format": "date" },
+        "appointmentTime": { "type": "string" },
+        "consultType": { "type": "string", "enum": ["Video Consult", "In-person"] },
+        "status": { "type": "string", "enum": ["pending", "confirmed", "cancelled", "completed"] },
+        "notes": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "patientId",
+        "patientName",
+        "patientEmail",
+        "doctorName",
+        "specialty",
+        "appointmentDate",
+        "appointmentTime",
+        "consultType",
+        "status",
+        "createdAt",
+        "updatedAt"
+      ]
     }
   },
   "firestore": {
     "users/{userId}": {
       "schema": { "$ref": "#/entities/User" },
       "description": "Stores user profiles and their roles."
+    },
+    "appointments/{appointmentId}": {
+      "schema": { "$ref": "#/entities/Appointment" },
+      "description": "Stores patient-booked appointments for dashboard scheduling and status tracking."
     }
   }
 }
